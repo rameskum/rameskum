@@ -26,15 +26,15 @@
 
 | Project | What changed |
 | --- | --- |
-| **Java data platform**<br />TD Securities | **60% ↓** file-upload latency and **40% ↓** feed onboarding time with a config-driven API Source Loader; Spring Boot on AKS with Helm, instrumented with OpenTelemetry → Datadog |
-| **ART - Automatic Recovery Tool**<br />Amdocs | Spring Boot console that detects billing data inconsistencies, reports them, and guides remediation - **25% ↓** operational overhead |
-| **Homelab fleet**<br />Personal | Six-host fleet split into edge, app, and data planes: Traefik, CrowdSec, and Authelia at the edge, with Beszel, Dozzle, and Homarr for health and logs |
+| **Java data platform**<br />TD Securities | File upload **20→2 min** with high-throughput batch inserts; feed onboarding **weeks→days** with a config-driven API Source Loader; Spring Boot on AKS with Helm, instrumented with OpenTelemetry → Datadog |
+| **ART - Automatic Recovery Tool**<br />Amdocs | Spring Boot console that detects billing data inconsistencies, reports them, and guides remediation - **25% lower** operational overhead |
+| **Homelab fleet**<br />Personal | Self-hosted platform on Proxmox and Unraid, deployed by GitHub Actions with Docker Compose, Ansible, and OpenTofu, with Traefik reverse-proxy routing and automated TLS |
 
 ## What I'm building
 
 - **A GitOps-driven homelab platform** - infrastructure as code, automated deployments, and self-service management of the services it runs
-- **A resume generated from YAML** - one version-controlled source rendered with RenderCV
-- **[dotfiles](https://github.com/rameskum/dotfiles)** - a reproducible Ubuntu setup with Nix and Home Manager: one command, the same machine every time
+- **A resume as data** - one version-controlled source, `content/resume.json`, drawn with Typst
+- **[dotfiles](https://github.com/rameskum/dotfiles)** - one command sets up the same shell and tools on Linux and macOS, with chezmoi and mise
 - **[portfolio](https://github.com/rameskum/portfolio)** and **[blog](https://github.com/rameskum/rameskum-blogs)** - the Next.js site at rameskum.com and the Hugo site behind my writing
 
 ## Recent writing
@@ -50,7 +50,7 @@ More at [blogs.rameskum.com](https://blogs.rameskum.com).
 ## Tech I work with
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring,postgres,kubernetes,azure,docker,linux,nix,ts,nextjs&perline=10" alt="Java, Spring, PostgreSQL, Kubernetes, Azure, Docker, Linux, Nix, TypeScript, Next.js" />
+  <img src="https://skillicons.dev/icons?i=java,spring,postgres,kubernetes,azure,docker,linux,ts,nextjs&perline=10" alt="Java, Spring, PostgreSQL, Kubernetes, Azure, Docker, Linux, TypeScript, Next.js" />
 </p>
 
 ## GitHub activity
